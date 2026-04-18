@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+*.sqlite3
+staticfiles/
+media/products/
+.DS_Store
